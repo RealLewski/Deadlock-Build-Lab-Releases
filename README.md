@@ -6,7 +6,7 @@ Not affiliated with or endorsed by Valve. Match data comes from the community se
 
 ## Download
 
-**[DeadlockBuildLab-Setup-1.1.0.exe](https://github.com/RealLewski/Deadlock-Build-Lab-Releases/raw/main/DeadlockBuildLab-Setup-1.1.0.exe)** (21 MB, Windows 10/11, 64-bit)
+**[DeadlockBuildLab-Setup-1.2.0.exe](https://github.com/RealLewski/Deadlock-Build-Lab-Releases/raw/main/DeadlockBuildLab-Setup-1.2.0.exe)** (21 MB, Windows 10/11, 64-bit)
 
 Windows will warn that the publisher is unknown because the installer is not signed: choose **More info → Run anyway**.
 
@@ -18,7 +18,7 @@ Windows will warn that the publisher is unknown because the installer is not sig
 
 ## Updating
 
-The lab tells you when a newer version is here. Download the new installer and run it over the old one; your settings and data are kept.
+The lab tells you when a newer version is here. Press **Update now** in the bar that appears: it downloads the new version, installs it and reopens the lab. Your settings and data are kept.
 
 ## What it reads
 
