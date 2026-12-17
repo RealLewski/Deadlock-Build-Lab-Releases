@@ -1,10 +1,11 @@
 name: Publish release
 
-# Whenever latest.json changes, publish the installer it names as a GitHub Release.
+# Whenever latest.json or the release notes change, publish the installer latest.json names as a GitHub Release
+# and keep every release's description in step with release-notes/.
 on:
   push:
     branches: [main]
-    paths: [latest.json, .github/workflows/release.yml]
+    paths: [latest.json, 'release-notes/**', .github/workflows/release.yml]
   workflow_dispatch:
 
 permissions:
@@ -15,13 +16,31 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Create the release
+      - name: Publish and describe
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           ver=$(jq -r .version latest.json)
           file=$(jq -r .file latest.json)
-          echo "$(jq -r .sha256 latest.json)  $file" | sha256sum -c -
-          if gh release view "v$ver" >/dev/null 2>&1; then echo "v$ver is already published"; exit 0; fi
-          jq -r .notes latest.json > notes.txt
-          gh release create "v$ver" "$file" --title "Deadlock Build Lab $ver" --notes-file notes.txt --latest
+          sha=$(jq -r .sha256 latest.json)
+          echo "$sha  $file" | sha256sum -c -
+          body() {
+            v="$1"
+            {
+              if [ -f "release-notes/v$v.md" ]; then cat "release-notes/v$v.md"; else printf '## What'"'"'s new in %s\n\n%s\n' "$v" "$(jq -r .notes latest.json)"; fi
+              echo
+              sed "s/{{VERSION}}/$v/g" release-notes/footer.md
+              if [ "$v" = "$ver" ]; then printf '\n## File\n\n- `%s`\n- SHA-256: `%s`\n' "$file" "$sha"; fi
+            } > body.md
+          }
+          body "$ver"
+          if gh release view "v$ver" >/dev/null 2>&1; then
+            gh release edit "v$ver" --notes-file body.md
+          else
+            gh release create "v$ver" "$file" --title "Deadlock Build Lab $ver" --notes-file body.md --latest
+          fi
+          for f in release-notes/v*.md; do
+            v=$(basename "$f" .md); v=${v#v}
+            [ "$v" = "$ver" ] && continue
+            if gh release view "v$v" >/dev/null 2>&1; then body "$v"; gh release edit "v$v" --notes-file body.md; fi
+          done
