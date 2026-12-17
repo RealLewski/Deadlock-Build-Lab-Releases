@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "file": "DeadlockBuildLab-Setup-1.3.0.exe",
-  "sha256": "e6d5739ad642040bb78b505bf2db75b879c98c1150679888a01b5a7374245628",
-  "notes": "Five sound styles to choose from under Settings: Glass, Quartz, Aurora, Pulse and Carbon."
+  "version": "1.3.1",
+  "file": "DeadlockBuildLab-Setup-1.3.1.exe",
+  "sha256": "157e933bb4aa6a46157c633c4e976f9322f25e9b49e49372206deaaa2f3cdde4",
+  "notes": "A sixth sound style, Keys: short, quiet keyboard-style micro-clicks and soft pops. Six styles in all under Settings."
 }
