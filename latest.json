@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "file": "DeadlockBuildLab-Setup-1.2.0.exe",
-  "sha256": "3f37665d4a70d19f7c39af7e9f94957b48b3c8dabc9871c5f055825bd7497126",
-  "notes": "Update from inside the lab with a download bar. Also in this version: guided first-start setup, a health check, patterns across your recent matches and review notes right after a match."
+  "version": "1.3.0",
+  "file": "DeadlockBuildLab-Setup-1.3.0.exe",
+  "sha256": "e6d5739ad642040bb78b505bf2db75b879c98c1150679888a01b5a7374245628",
+  "notes": "Five sound styles to choose from under Settings: Glass, Quartz, Aurora, Pulse and Carbon."
 }
