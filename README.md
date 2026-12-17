@@ -6,7 +6,7 @@ Not affiliated with or endorsed by Valve. Match data comes from the community se
 
 ## Download
 
-**[DeadlockBuildLab-Setup-1.0.0.exe](https://github.com/RealLewski/Deadlock-Build-Lab-Releases/raw/main/DeadlockBuildLab-Setup-1.0.0.exe)** (21 MB, Windows 10/11, 64-bit)
+**[DeadlockBuildLab-Setup-1.1.0.exe](https://github.com/RealLewski/Deadlock-Build-Lab-Releases/raw/main/DeadlockBuildLab-Setup-1.1.0.exe)** (21 MB, Windows 10/11, 64-bit)
 
 Windows will warn that the publisher is unknown because the installer is not signed: choose **More info → Run anyway**.
 

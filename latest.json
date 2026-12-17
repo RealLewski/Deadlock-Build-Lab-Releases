@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "file": "DeadlockBuildLab-Setup-1.0.0.exe",
-  "sha256": "34ecf3b228352d6b3afe17dd4cfeffeb37db6afc81ced2ba30ae94045fdabef1",
-  "notes": "First release."
+  "version": "1.1.0",
+  "file": "DeadlockBuildLab-Setup-1.1.0.exe",
+  "sha256": "afb3b6b768c789f39a6653711818374dc484a5d7968534fffea441b5f1934060",
+  "notes": "Guided first-start setup, a health check with copyable diagnostics, patterns across your recent matches, review notes right after a match, and the window now reopens where you left it."
 }
