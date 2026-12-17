@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "file": "DeadlockBuildLab-Setup-1.3.1.exe",
-  "sha256": "157e933bb4aa6a46157c633c4e976f9322f25e9b49e49372206deaaa2f3cdde4",
-  "notes": "A sixth sound style, Keys: short, quiet keyboard-style micro-clicks and soft pops. Six styles in all under Settings."
+  "version": "1.4.0",
+  "file": "DeadlockBuildLab-Setup-1.4.0.exe",
+  "sha256": "da2ad6103f9c25a885a8d1239290653ca98b64abcf5d50e0b0a61eb10d5c9471",
+  "notes": "A progress bar for the first data download: which step it is on, how many files or builds are done, and the time left."
 }
