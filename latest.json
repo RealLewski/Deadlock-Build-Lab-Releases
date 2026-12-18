@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "file": "DeadlockBuildLab-Setup-1.4.0.exe",
-  "sha256": "da2ad6103f9c25a885a8d1239290653ca98b64abcf5d50e0b0a61eb10d5c9471",
-  "notes": "A progress bar for the first data download: which step it is on, how many files or builds are done, and the time left."
+  "version": "1.5.0",
+  "file": "DeadlockBuildLab-Setup-1.5.0.exe",
+  "sha256": "be42da724c9a18e2444da32c3e21679d24333dd36a8d899daa2e3447de255780",
+  "notes": "Every build is now checked against the box rules, upgrades show their whole chain, heroes appear during the pre-game countdown, and the match review follows the rank you picked."
 }

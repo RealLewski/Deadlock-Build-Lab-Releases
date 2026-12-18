@@ -19,4 +19,4 @@ Press **Update now** in the bar at the top of the lab. It downloads this version
 
 - Not affiliated with or endorsed by Valve. Match data comes from the community service deadlock-api.com.
 - The lab reads Deadlock's console log and the public spectator broadcast. It never reads or changes game memory or game files.
-- Both teams appear about a minute after a lobby forms, because the public broadcast starts that far behind the game.
+- Both full teams appear about a minute after a lobby forms, because the public broadcast starts that far behind the game. From 1.5.0 the heroes picked show within seconds, without teams.
