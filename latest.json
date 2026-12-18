@@ -1,6 +1,6 @@
 {
-  "version": "1.5.3",
-  "file": "DeadlockBuildLab-Setup-1.5.3.exe",
-  "sha256": "4d077cbd166694357571095d52dd7d4aac358b11e7cac439dca745c83fd01011",
-  "notes": "Tighter sync: exact pause handling, measured broadcast lag, and faster overlay and Live page refresh."
+  "version": "1.6.0",
+  "file": "DeadlockBuildLab-Setup-1.6.0.exe",
+  "sha256": "cd1907c3ab10b391dc281d6a637e47263c90f677eed4a8ef68ba2e3ce138821a",
+  "notes": "New Public builds tab: the in-game builds players at your chosen rank are running, with games and win rates from real matches."
 }
