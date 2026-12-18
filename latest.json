@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "file": "DeadlockBuildLab-Setup-1.5.0.exe",
-  "sha256": "be42da724c9a18e2444da32c3e21679d24333dd36a8d899daa2e3447de255780",
-  "notes": "Every build is now checked against the box rules, upgrades show their whole chain, heroes appear during the pre-game countdown, and the match review follows the rank you picked."
+  "version": "1.5.1",
+  "file": "DeadlockBuildLab-Setup-1.5.1.exe",
+  "sha256": "d3077153c28b42c849c863a0c1447c8a28c639d691b8e6d9934b1048f4c752f5",
+  "notes": "Thin styles fill their missing slots from the hero's main build, and the match review follows the style tab you pick."
 }
