@@ -1,6 +1,6 @@
 {
-  "version": "1.5.1",
-  "file": "DeadlockBuildLab-Setup-1.5.1.exe",
-  "sha256": "d3077153c28b42c849c863a0c1447c8a28c639d691b8e6d9934b1048f4c752f5",
-  "notes": "Thin styles fill their missing slots from the hero's main build, and the match review follows the style tab you pick."
+  "version": "1.5.2",
+  "file": "DeadlockBuildLab-Setup-1.5.2.exe",
+  "sha256": "846046b3d69f7896a30691c3d8443a47af6ebfe313ee6cb5b070791b3cf41d47",
+  "notes": "The overlay's timers now follow game pauses instead of running through them."
 }
