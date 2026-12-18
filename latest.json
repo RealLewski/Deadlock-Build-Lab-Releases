@@ -1,6 +1,6 @@
 {
-  "version": "1.5.2",
-  "file": "DeadlockBuildLab-Setup-1.5.2.exe",
-  "sha256": "846046b3d69f7896a30691c3d8443a47af6ebfe313ee6cb5b070791b3cf41d47",
-  "notes": "The overlay's timers now follow game pauses instead of running through them."
+  "version": "1.5.3",
+  "file": "DeadlockBuildLab-Setup-1.5.3.exe",
+  "sha256": "4d077cbd166694357571095d52dd7d4aac358b11e7cac439dca745c83fd01011",
+  "notes": "Tighter sync: exact pause handling, measured broadcast lag, and faster overlay and Live page refresh."
 }
