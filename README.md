@@ -6,7 +6,7 @@ Not affiliated with or endorsed by Valve. Match data comes from the community se
 
 ## Download
 
-**[Download the latest installer](https://github.com/RealLewski/Deadlock-Build-Lab-Releases/releases/latest)** (21 MB, Windows 10/11, 64-bit). Every version is listed under [Releases](https://github.com/RealLewski/Deadlock-Build-Lab-Releases/releases).
+**[Download the latest installer](https://github.com/RealLewski/Project-Eternus/releases/latest)** (21 MB, Windows 10/11, 64-bit). Every version is listed under [Releases](https://github.com/RealLewski/Project-Eternus/releases).
 
 Windows will warn that the publisher is unknown because the installer is not signed: choose **More info → Run anyway**.
 
