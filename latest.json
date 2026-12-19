@@ -1,6 +1,6 @@
 {
-  "version": "1.8.0",
-  "file": "ProjectEternus-Setup-1.8.0.exe",
-  "sha256": "0903307b6f04c5dcb2e2ae6fc1385bb04d34e1a3c1d9e7e46233594a6e6de570",
-  "notes": "Deadlock Build Lab is now Project Eternus."
+  "version": "1.10.0",
+  "file": "ProjectEternus-Setup-1.10.0.exe",
+  "sha256": "a607bb74613e995fc73d518c879ad214ef566981fa7f225b73734ca9bb00a6d8",
+  "notes": "A new logo with an opening animation and a tray icon that shows what the tool is doing, plus hero suggestions, quick search and themes."
 }
