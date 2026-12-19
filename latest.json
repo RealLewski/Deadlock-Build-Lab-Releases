@@ -1,6 +1,6 @@
 {
-  "version": "1.10.0",
-  "file": "ProjectEternus-Setup-1.10.0.exe",
-  "sha256": "a607bb74613e995fc73d518c879ad214ef566981fa7f225b73734ca9bb00a6d8",
-  "notes": "A new logo with an opening animation and a tray icon that shows what the tool is doing, plus hero suggestions, quick search and themes."
+  "version": "1.11.0",
+  "file": "ProjectEternus-Setup-1.11.0.exe",
+  "sha256": "c2372f955a10df0f4ca4c3810a24506d868e67d5fc3035916b7d173d394cd73a",
+  "notes": "The logo is now a fused PE monogram."
 }
