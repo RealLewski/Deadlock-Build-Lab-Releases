@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "file": "DeadlockBuildLab-Setup-1.6.0.exe",
-  "sha256": "cd1907c3ab10b391dc281d6a637e47263c90f677eed4a8ef68ba2e3ce138821a",
-  "notes": "New Public builds tab: the in-game builds players at your chosen rank are running, with games and win rates from real matches."
+  "version": "1.6.1",
+  "file": "DeadlockBuildLab-Setup-1.6.1.exe",
+  "sha256": "73cedce1507ff193d953f349644582711860d701bf9de14e8f25cc92f2428744",
+  "notes": "25 public builds per hero at every rank, and a fix for a build that could not be made."
 }
