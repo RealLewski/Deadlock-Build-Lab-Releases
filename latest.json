@@ -1,6 +1,6 @@
 {
-  "version": "1.6.2",
-  "file": "DeadlockBuildLab-Setup-1.6.2.exe",
-  "sha256": "38ab4e04b878b5891dcd5ce4d1fc2493211f9814185436bd616f9ba75e798bd2",
-  "notes": "Cleaner public build lists, and the tool tidies up after itself."
+  "version": "1.7.0",
+  "file": "DeadlockBuildLab-Setup-1.7.0.exe",
+  "sha256": "65ea40893d8e80104f85bc263cd4a21e532ecb85076813992ccabb1239aa0be8",
+  "notes": "A startup guide that walks new users through the tool."
 }
