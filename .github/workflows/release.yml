@@ -37,7 +37,7 @@ jobs:
           if gh release view "v$ver" >/dev/null 2>&1; then
             gh release edit "v$ver" --notes-file body.md
           else
-            gh release create "v$ver" "$file" --title "Deadlock Build Lab $ver" --notes-file body.md --latest
+            gh release create "v$ver" "$file" --title "Project Eternus $ver" --notes-file body.md --latest
           fi
           for f in release-notes/v*.md; do
             v=$(basename "$f" .md); v=${v#v}

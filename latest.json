@@ -1,6 +1,6 @@
 {
-  "version": "1.7.1",
-  "file": "DeadlockBuildLab-Setup-1.7.1.exe",
-  "sha256": "243bf6bb2d52af92899f1449a08943988cccdb7ce214895ed4f14ba8474339fb",
-  "notes": "The installer no longer fails when the lab is still running."
+  "version": "1.8.0",
+  "file": "ProjectEternus-Setup-1.8.0.exe",
+  "sha256": "0903307b6f04c5dcb2e2ae6fc1385bb04d34e1a3c1d9e7e46233594a6e6de570",
+  "notes": "Deadlock Build Lab is now Project Eternus."
 }

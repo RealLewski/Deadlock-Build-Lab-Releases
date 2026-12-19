@@ -1,6 +1,6 @@
-# Deadlock Build Lab
+# Project Eternus
 
-A Windows companion for Deadlock: hero builds worked out from how abilities and items chain together and checked against match data, live match tracking, an in-game overlay with timers, and post-match reviews.
+A build lab for Deadlock on Windows (formerly Deadlock Build Lab): hero builds worked out from how abilities and items chain together and checked against match data, live match tracking, an in-game overlay with timers, and post-match reviews.
 
 Not affiliated with or endorsed by Valve. Match data comes from the community service deadlock-api.com.
 

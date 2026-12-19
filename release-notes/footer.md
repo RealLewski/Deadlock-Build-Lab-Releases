@@ -1,13 +1,13 @@
 ## Install
 
-1. Download `DeadlockBuildLab-Setup-{{VERSION}}.exe` from **Assets** below and run it.
+1. Download `ProjectEternus-Setup-{{VERSION}}.exe` from **Assets** below and run it.
 2. Windows will warn that the publisher is unknown because the installer is not signed: choose **More info → Run anyway**.
 
 Windows 10 or 11, 64-bit. No administrator rights needed. About 15 GB of free disk space for the match data.
 
 ## Already installed?
 
-Press **Update now** in the bar at the top of the lab. It downloads this version, installs it and reopens the lab. Your settings and data are kept. Copies older than 1.2.0 update by running the new installer over the old one.
+Press **Update now** in the bar at the top of the tool. It downloads this version, installs it and reopens the lab. Your settings and data are kept. Copies older than 1.2.0 update by running the new installer over the old one.
 
 ## First start
 
